@@ -1,0 +1,64 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+p {
+  text-align: justify;
+}
+
+#downloads {
+  display: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+h1 {
+  text-shadow: 0 0 10px;
+}
+
+h2 {
+  text-shadow: 0 0 5px;
+}
+
+iframe {
+  display: block;
+  margin: auto;
+}
+
+ul li {
+  list-style-image: none;
+}
+
+li {
+  list-style-type: "– ";
+}
+
+ol > li {
+  list-style-type: decimal;
+}
+
+table {
+  display: block;
+  overflow-x: auto;
+}
+
+pre {
+  overflow-x: auto;
+}
+
+#markdown-toc {
+  border-left: 2px solid;
+  padding-left: 1.5em;
+  margin: 1.5em 0;
+}
+
+h1 + p strong {
+  font-size: 1.1em;
+}

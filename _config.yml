@@ -1,0 +1,14 @@
+title: Liquidsoap security advisories
+description: Security advisories for Liquidsoap.
+theme: jekyll-theme-hacker
+collections:
+  advisories:
+    output: true
+    permalink: /:name/
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - README.md
