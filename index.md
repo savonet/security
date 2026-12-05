@@ -19,7 +19,8 @@ No advisories have been published yet.
 Reporting a security issue
 --------------------------
 
-Please do not open a public issue. Send a private message to a maintainer on
-our [Discord](http://chat.liquidsoap.info/) instead.
+Please do not open a public issue. Use [GitHub's private vulnerability
+reporting](https://github.com/savonet/liquidsoap/security/advisories/new)
+instead: only the maintainers can see your report.
 
 <center><a href="https://www.liquidsoap.info/"><img src="https://www.liquidsoap.info/assets/img/bottle_invert.png" alt="Liquidsoap" height="100px" style="margin-top: 50px;"/></a></center>
